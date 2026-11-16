@@ -154,6 +154,14 @@ export default function ResumePage() {
                   </a>
                 );
               })}
+              <a
+                href={SITE_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="hover:text-foreground"
+              >
+                amansinganamala.vercel.app
+              </a>
             </p>
           )}
         </header>
